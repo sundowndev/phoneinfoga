@@ -15,7 +15,7 @@ E.164 formatting for phone numbers entails the following:
 - A + (plus) sign
 - International Country Calling code
 - Local Area code
-- Local Phone number
+- Local 9829062040
 
 For example, here’s a US-based number in standard local formatting: (415) 555-2671
 
